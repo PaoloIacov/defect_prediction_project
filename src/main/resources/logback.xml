@@ -1,0 +1,20 @@
+<configuration>
+    <!-- Appender per la console con supporto colori ANSI -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <withJansi>false</withJansi>
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} %highlight(%-5level) %cyan(%logger{20}) - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Livello di log di default per il tuo progetto -->
+    <root level="INFO">
+        <appender-ref ref="STDOUT" />
+    </root>
+
+    <!-- Silenzia JGit e HttpClient -->
+    <logger name="org.eclipse.jgit" level="WARN" />
+    <logger name="org.apache.http" level="WARN" />
+    <!-- Silenzia i WARN di PMD (LoosePackageCoupling, IncrementalAnalysis) -->
+    <logger name="net.sourceforge.pmd" level="ERROR" />
+</configuration>

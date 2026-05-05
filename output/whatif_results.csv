@@ -1,0 +1,10 @@
+Dataset,A,E
+A,1338,1343
+B+,1163,1163
+B,,1034
+C,175,180
+
+--- OUTCOMES ---
+In total (Bug prevenuti),129
+In proportion (su totale A),9,64%
+Out of preventable ones (su totale B+),11,09%
